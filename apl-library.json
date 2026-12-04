@@ -1,0 +1,20 @@
+{
+  "name": "mkdocs_glightbox",
+  "package": "mkdocs-glightbox",
+  "version": "1.0.0",
+  "title": "مكتبة mkdocs_glightbox — مكتبة mkdocs_glightbox للغة APL للغة APL",
+  "description": "مكتبة mkdocs_glightbox للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_glightbox.",
+  "entry": "mkdocs_glightbox_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mkdocs-glightbox"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mkdocs_glightbox"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_glightbox"
+}
